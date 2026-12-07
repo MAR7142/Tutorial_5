@@ -1,0 +1,1 @@
+- W05 · Copilot CLI (GPT-6 Luna) + Claude (Opus 5.5) · Used for: Copilot wired up shop-helper and added total_wait_days with a new test file and a customer doc; Claude explained the slides · Checked by: copilot skill list, the hook tested by hand (deny), /env showing the hook, git status
